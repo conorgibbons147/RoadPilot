@@ -1,0 +1,14 @@
+# Secrets
+.env
+env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Generated demo images
+data/followup/
